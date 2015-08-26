@@ -1,4 +1,4 @@
-Choosing a bank for your business involves more than opening a new account at your personal bank or picking the branch office nearest your company. You need to understand what services you require and how much they cost. Ideally you’ll find a banker who will take the time to walk you through how to solve a problem, so you can go back to running your business. Still, some business owners may spend more time shopping for a $300 laser printer than they would shopping for a [http://www.bank-bni.com bank]
+Choosing a bank for your business involves more than opening a new account at your personal bank or picking the branch office nearest your company. You need to understand what services you require and how much they cost. Ideally you’ll find a banker who will take the time to walk you through how to solve a problem, so you can go back to running your business. Still, some business owners may spend more time shopping for a $300 laser printer than they would shopping for a <a href="http://www.bank-bni.com">bankbni</a>
 
 Here are a few issues to keep in mind when you look for a banker:
 
